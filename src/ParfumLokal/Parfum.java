@@ -66,7 +66,9 @@ public class Parfum extends Product implements ProductOperasi {
         else return "Basic";
     }
 
-    // Method untuk get status
+    /* Method untuk get status
+    Parfum tersedia atau stok udah habis
+     */
     @Override
     public String getStatus() {
         if (stok > 20) return "Tersedia Banyak";
